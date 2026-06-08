@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/backend/api/:name.php",
+      "destination": "/api/:name"
+    }
+  ]
+}
