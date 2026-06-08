@@ -79,7 +79,7 @@ $section
 
   $launcherCards.Add(@"
       <div class="launcher__card">
-        <a href="pages/$id.html">$title</a>
+        <a href="/pages/$id.html">$title</a>
         <p>$id</p>
       </div>
 "@)

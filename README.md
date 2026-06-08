@@ -13,6 +13,7 @@ Folder ini berisi versi HTML ReWorth yang sudah dipecah per page, jadi flow-nya 
 - `backend/` berisi endpoint PHP JSON untuk hosting lokal berbasis PHP.
 - `api/` berisi serverless function yang kompatibel dengan Vercel dan tersambung ke Supabase.
 - `db/` berisi catatan koneksi database dan referensi schema yang dipakai bersama dashboard.
+- `ROUTES.md` berisi daftar URL lengkap untuk semua halaman dan API.
 
 ## Cara Pakai Lokal
 
